@@ -2087,7 +2087,7 @@ body {
 }
 
 .servicios-hero h1 {
-  max-width: none;
+  max-width: 500px;
   margin-bottom: 0;
   color: #fafafa;
   font-family: "Inter", sans-serif;
