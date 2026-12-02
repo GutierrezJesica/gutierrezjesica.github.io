@@ -40,14 +40,50 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Jesica Gutierrez",
-    "url": "https://gutierrezjesica.github.io/",
-    "jobTitle": "Frontend Developer & Web Designer",
-    "sameAs": [
-      "https://www.linkedin.com/in/gutierrezjesica",
-      "https://www.behance.net/gutierrezjesica",
-      "https://github.com/GutierrezJesica"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://gutierrezjesica.github.io/#website",
+        "url": "https://gutierrezjesica.github.io/",
+        "name": "Jesica Gutierrez | Frontend Developer & Web Designer",
+        "description": "Dise\u00f1o y desarrollo de sitios web profesionales y tiendas online, con foco en accesibilidad, rendimiento y SEO t\u00e9cnico.",
+        "inLanguage": "es-AR",
+        "publisher": {
+          "@id": "https://gutierrezjesica.github.io/#person"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://gutierrezjesica.github.io/#webpage",
+        "url": "https://gutierrezjesica.github.io/",
+        "name": "Jesica Gutierrez | Frontend Developer & Web Designer",
+        "description": "\u00bfNecesit\u00e1s una web para tu negocio? Dise\u00f1o y desarrollo sitios web profesionales y tiendas online, con foco en accesibilidad, rendimiento y SEO t\u00e9cnico.",
+        "inLanguage": "es-AR",
+        "isPartOf": {
+          "@id": "https://gutierrezjesica.github.io/#website"
+        },
+        "about": {
+          "@id": "https://gutierrezjesica.github.io/#person"
+        },
+        "primaryImageOfPage": "https://gutierrezjesica.github.io/og-image.jpg"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://gutierrezjesica.github.io/#person",
+        "name": "Jesica Gutierrez",
+        "url": "https://gutierrezjesica.github.io/",
+        "image": "https://gutierrezjesica.github.io/og-image.jpg",
+        "jobTitle": "Frontend Developer & Web Designer",
+        "homeLocation": {
+          "@type": "City",
+          "name": "La Plata, Buenos Aires, Argentina"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/gutierrezjesica",
+          "https://www.behance.net/gutierrezjesica",
+          "https://github.com/GutierrezJesica"
+        ]
+      }
     ]
   }
   </script>
